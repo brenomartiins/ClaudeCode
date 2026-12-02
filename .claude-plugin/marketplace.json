@@ -1,0 +1,18 @@
+{
+  "name": "breno-plugins",
+  "owner": {
+    "name": "Breno Martins"
+  },
+  "metadata": {
+    "description": "Plugins do Breno Martins para os negócios Four Fit, Kilav Express e demais empresas.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "four-fit-negocios",
+      "source": "./plugins/four-fit-negocios",
+      "description": "Contexto dos negócios do Breno (Four Fit Academia, Four Fit Cross, Four Fit Fisio, Kilav Express e outros) e o jeito de trabalhar que ele prefere.",
+      "version": "0.1.0"
+    }
+  ]
+}
